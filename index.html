@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HRMS WhatsApp Agent | Health Unit Surveillance Assistant</title>
+    <meta name="description" content="AI-powered WhatsApp agent for HRMS health unit surveillance and monitoring. Instant query responses, real-time health data tracking, and automated assistance for health department staff under supervision of the Health and Population Department.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon"><img src="logo.png" width="40" height="40" alt="AiDia Logo" style="border-radius: 50%;"/></div>
+                AiDia
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#privacy">Privacy</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="https://play.google.com/store/apps/details?id=com.neuroxes.aidia" class="cta-button" style="color: white;">Download App</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Monitor Health Units Efficiently with AI</h1>
+            <p>Real-time query responses, instant health unit data surveillance, and automated assistance. Empower health department staff to manage queries seamlessly under the Health and Population Department supervision.</p>
+            <div class="hero-buttons">
+                <a href="#download" class="cta-button">Get Started Free</a>
+                <a href="#how-it-works" class="secondary-button">See How It Works</a>
+            </div>
+            <div class="hero-image">
+                <svg width="300" height="300" viewBox="0 0 300 300" style="opacity: 0.8;">
+                    <circle cx="150" cy="150" r="120" fill="url(#grad1)" opacity="0.2"/>
+                    <circle cx="150" cy="150" r="90" fill="url(#grad2)" opacity="0.3"/>
+                    <path d="M150 80 L150 120 M150 180 L150 220 M80 150 L120 150 M180 150 L220 150" stroke="#126531" stroke-width="8" stroke-linecap="round"/>
+                    <circle cx="150" cy="150" r="30" fill="#126531"/>
+                    <defs>
+                        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#126531;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#1a7d42;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#1a7d42;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#10b981;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <h2 class="section-title">Powerful Features for Health Unit Management</h2>
+        <p class="section-subtitle">Everything you need to monitor and manage health units efficiently</p>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h3>WhatsApp Integration</h3>
+                <p>Seamless WhatsApp integration for instant query responses and real-time communication with health unit staff.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Health Unit Monitoring</h3>
+                <p>Real-time surveillance and monitoring of health units under your supervision with instant alerts and updates.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon" style="color: white;">📊</div>
+                <h3>Data Analytics</h3>
+                <p>Comprehensive analytics and reporting for health unit performance metrics and operational insights.</p>
+            </div>
+            <script>
+                // ensure the "Voice Input" feature icon is white
+                (function(){
+                    document.querySelectorAll('.feature-card').forEach(card => {
+                        const title = card.querySelector('h3');
+                        if (title && title.textContent.trim().toLowerCase() === 'voice input') {
+                            const icon = card.querySelector('.feature-icon');
+                            if (icon) icon.style.color = 'white';
+                        }
+                    });
+                })();
+            </script>
+            <div class="feature-card">
+                <div class="feature-icon">🔔</div>
+                <h3>Instant Notifications</h3>
+                <p>Get immediate notifications for critical health unit updates, alerts, and surveillance data.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Privacy First</h3>
+                <p>Your health data stays secure. We ensure compliance with data protection regulations and privacy standards.</p>
+            </div>
+        </div>
+    </section>
+                <div class="feature-icon">🎙️</div>
+                <h3>Voice Input</h3>
+                <p>Log meals hands-free with voice commands for quick and convenient tracking on the go.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Privacy First</h3>
+                <p>Your health data stays on your device. We never sell or share your personal information.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <h2 class="section-title">How HRMS WhatsApp Agent Works</h2>
+        <p class="section-subtitle">Get started in three simple steps</p>
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>Query Submission</h3>
+                    <p>Health unit staff submit queries via WhatsApp to the HRMS Agent for instant responses and support.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>Instant Processing</h3>
+                    <p>The AI agent processes queries instantly and provides accurate, relevant responses based on health unit data and policies.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>Surveillance & Monitoring</h3>
+                    <p>Supervisors monitor real-time activity, track responses, and maintain oversight of all health unit communications and updates.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy Section -->
+    <section class="privacy" id="privacy">
+        <h2 class="section-title">Your Data Security Matters</h2>
+        <p class="section-subtitle">We prioritize data protection and security standards</p>
+        <div class="privacy-grid">
+            <div class="privacy-card">
+                <div class="privacy-icon">🔐</div>
+                <h3>Encrypted Storage</h3>
+                <p>All health unit data is encrypted and stored securely with industry-standard protection measures.</p>
+            </div>
+            <div class="privacy-card">
+                <div class="privacy-icon">🚫</div>
+                <h3>Data Privacy</h3>
+                <p>We maintain strict confidentiality of health unit information and comply with data protection regulations.</p>
+            </div>
+            <div class="privacy-card">
+                <div class="privacy-icon">🛡️</div>
+                <h3>HTTPS Encryption</h3>
+                <p>All communications are secured with industry-standard HTTPS/TLS encryption protocols.</p>
+            </div>
+            <div class="privacy-card">
+                <div class="privacy-icon">✅</div>
+                <h3>Access Control</h3>
+                <p>Role-based access control ensures only authorized personnel can view sensitive health unit data.</p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="privacy-policy.html" class="secondary-button">Read Full Privacy Policy</a>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="download">
+        <h2>Ready to Streamline Health Unit Management?</h2>
+        <p>Empower your health department with intelligent surveillance and instant query resolution</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+            <a href="https://play.google.com/store/apps/details?id=com.neuroxes.hrms" class="cta-button">
+                <span style="font-size: 1.5rem; margin-right: 0.5rem;">📱</span>
+                Download on Google Play
+            </a>
+            <a href="#" class="cta-button">
+                <span style="font-size: 1.5rem; margin-right: 0.5rem;">🍎</span>
+                Download on App Store
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>HRMS WhatsApp Agent</h3>
+                <p style="color: rgba(255, 255, 255, 0.7);">AI-powered health unit surveillance and automated query resolution system.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Product</h3>
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#download">Download</a></li>
+                    <li><a href="#">Pricing</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="mailto:support@neuroxes.com">support@neuroxes.com</a></li>
+                    <li><a href="https://www.neuroxes.com">www.neuroxes.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Neuroxes. All rights reserved. | <strong>Health and Population Department Supervised Surveillance System</strong></p>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile menu toggle (basic implementation)
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+        
+        mobileMenu.addEventListener('click', () => {
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+        });
+    </script>
+</body>
+</html>
